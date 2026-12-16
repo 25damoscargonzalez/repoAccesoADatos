@@ -19,6 +19,21 @@
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/libs/mysql-connector-java-5.1.44-bin.jar!/" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="project.structure.last.edited" value="Libraries" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\oscar\Documents\2026-27\CURSO 26-27\Acceso a datos (Elena)\AccesoADatosInteliJ\IdeaProjects\Practica1UD2OscarGonzalez" />
+    </key>
   </component>
   <component name="RunDashboard">
     <option name="ruleStates">
@@ -43,6 +58,9 @@
       <option name="presentableId" value="Default" />
       <updated>1795507965883</updated>
       <workItem from="1795507972288" duration="193000" />
+      <workItem from="1797275989558" duration="602000" />
+      <workItem from="1797321472359" duration="2668000" />
+      <workItem from="1797405482333" duration="6825000" />
     </task>
     <servers />
   </component>
