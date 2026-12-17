@@ -19,7 +19,7 @@
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/libs/mysql-connector-java-5.1.44-bin.jar!/" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -61,6 +61,8 @@
       <workItem from="1797275989558" duration="602000" />
       <workItem from="1797321472359" duration="2668000" />
       <workItem from="1797405482333" duration="6825000" />
+      <workItem from="1797492064194" duration="6839000" />
+      <workItem from="1797532271212" duration="6512000" />
     </task>
     <servers />
   </component>
