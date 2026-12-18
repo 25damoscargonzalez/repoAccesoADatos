@@ -12,6 +12,9 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Kotlin File" />
+        <option value="Kotlin Enum" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -47,6 +50,26 @@
       </list>
     </option>
   </component>
+  <component name="RunManager">
+    <configuration name="Principal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="main.Principal" />
+      <module name="Practica1UD2OscarGonzalez" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Principal" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SvnConfiguration">
     <configuration />
   </component>
@@ -63,6 +86,7 @@
       <workItem from="1797405482333" duration="6825000" />
       <workItem from="1797492064194" duration="6839000" />
       <workItem from="1797532271212" duration="6512000" />
+      <workItem from="1797577680742" duration="3562000" />
     </task>
     <servers />
   </component>

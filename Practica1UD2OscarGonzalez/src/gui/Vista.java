@@ -6,97 +6,143 @@ import javax.swing.*;
 
 public class Vista {
 
-    private JTabbedPane tabbedPane1;
-    private JPanel panel1;
-    private JPanel JPanelProductos;
-    private JPanel JPanelClientes;
-    private JPanel JPanelNuevaVenta;
-    private JPanel JPanelPedidos;
+    JTabbedPane tabbedPane1;
+    JPanel panel1;
 
-    private JRadioButton radioBtnAccesorio;
-    private JRadioButton radioBtnCamara;
-    private JRadioButton radioBtnIluminacion;
-    private JRadioButton radioBtnObjetivo;
-    private JTextField txtNombreProducto;
-    private JTextField txtPrecio;
-    private JTextField txtTipoSensor;
-    private JTextField txtVideoMax;
-    private JCheckBox chkEsSinEspejo;
-    private JButton btnCrearNuevoProducto;
-    private JButton btnLimpiarProducto;
-    private JLabel lblNombreProducto;
-    private JLabel lblMarca;
-    private JLabel lblPrecio;
-    private JLabel lblStock;
-    private JSpinner spnStock;
-    private JLabel lblTipoSensor;
-    private JTextField txtResolucionMpx;
-    private JLabel lblResolucionMpx;
-    private JLabel lblVideoMax;
-    private JButton btnModificarProducto;
-    private JButton btnEliminarProducto;
-    private JLabel lblFechaCreacion;
-    private JTable tablaProductos;
-    private JTextField txtMarca;
-    private DatePicker dpFechaCreacionProducto;
-    private JLabel lblFichaDelCliente;
-    private JTextField txtDNI;
-    private JTextField txtNombreCliente;
-    private JLabel lblDNI;
-    private JLabel lblNombreCliente;
-    private JTextField txtApellidosCliente;
-    private JLabel lblEmail;
-    private JTextField txtEmail;
-    private JTextField txtTelefono;
-    private JTextField txtDireccion;
-    private JTextField txtCiudad;
-    private JTextField txtCP;
-    private JLabel lblTelefono;
-    private JLabel lblDireccion;
-    private JLabel lblCiudad;
-    private JLabel lblCP;
-    private JTextField txtBuscarCliente;
-    private JButton btnBuscarCliente;
-    private JButton btnCrearNuevoCliente;
-    private JButton btnLimpiarCliente;
-    private JButton btnModificarCliente;
-    private JButton btnEliminarCliente;
-    private JTable tablaClientes;
-    private JLabel lblCliente;
-    private JLabel lblFechaVenta;
-    private DatePicker dpFechaVenta;
-    private JComboBox cmbMetodoPago;
-    private JLabel lblMetodoPago;
-    private JLabel lblProducto;
-    private JLabel lblCantidad;
-    private JPanel panelResumenVenta;
-    private JLabel lblResumen;
-    private JLabel lblIVA;
-    private JLabel lblBaseImponible;
-    private JLabel lblResultadoBaseImponible;
-    private JLabel lblResultadoIVA;
-    private JLabel lblTotal;
-    private JLabel lblResultadoTotal;
-    private JButton btnConfirmarVenta;
-    private JButton btnAnadirVenta;
-    private JTable tablaNuevaVenta;
-    private JButton btnEliminarVenta;
-    private JButton btnBuscarProducto;
-    private JTextField txtBuscarProducto;
-    private JComboBox cmbFiltroBuscar;
-    private JComboBox cmbFiltroPedidos;
-    private JTextField txtBuscarClienteFecha;
-    private JButton btnBuscarPedido;
-    private JButton btnMarcarEnviado;
-    private JButton btnCancelarPedido;
-    private JTable tablaBuscarPedido;
-    private JTable tablaResumenPedido;
-    private JLabel lblResumenPedido;
-    private JComboBox cmbProductos;
-    private JSpinner spnCantidad;
-    private JLabel lblApellidosCliente;
-    private JComboBox cmbClientes;
+    //PANEL PRODUCTOS
+    JPanel JPanelProductos;
 
+    JRadioButton radioBtnAccesorio;
+    JRadioButton radioBtnCamara;
+    JRadioButton radioBtnIluminacion;
+    JRadioButton radioBtnObjetivo;
+
+    JLabel lblNombreProducto;
+    JTextField txtNombreProducto;
+
+    JLabel lblMarca;
+    JTextField txtMarca;
+
+    JLabel lblFechaCreacion;
+    DatePicker dpFechaCreacionProducto;
+
+    JLabel lblPrecio;
+    JTextField txtPrecio;
+
+    JLabel lblStock;
+    JSpinner spnStock;
+
+    JLabel lblTipoSensor;
+    JTextField txtTipoSensor;
+
+    JLabel lblResolucionMpx;
+    JTextField txtResolucionMpx;
+
+    JLabel lblVideoMax;
+    JTextField txtVideoMax;
+
+    JCheckBox chkEsSinEspejo;
+
+    JButton btnCrearNuevoProducto;
+    JButton btnLimpiarProducto;
+
+    JComboBox cmbFiltroBuscar;
+    JTextField txtBuscarProducto;
+    JButton btnBuscarProducto;
+
+    JTable tablaProductos;
+    JButton btnModificarProducto;
+    JButton btnEliminarProducto;
+
+    //PANEL CLIENTES
+    JPanel JPanelClientes;
+
+    JLabel lblFichaDelCliente;
+
+    JLabel lblDNI;
+    JTextField txtDNI;
+
+    JLabel lblNombreCliente;
+    JTextField txtNombreCliente;
+
+    JLabel lblApellidosCliente;
+    JTextField txtApellidosCliente;
+
+    JLabel lblEmail;
+    JTextField txtEmail;
+
+    JLabel lblTelefono;
+    JTextField txtTelefono;
+
+    JLabel lblDireccion;
+    JTextField txtDireccion;
+
+    JLabel lblCiudad;
+    JTextField txtCiudad;
+
+    JLabel lblCP;
+    JTextField txtCP;
+
+    JButton btnCrearNuevoCliente;
+    JButton btnLimpiarCliente;
+
+    JTextField txtBuscarCliente;
+    JButton btnBuscarCliente;
+    JButton btnModificarCliente;
+    JButton btnEliminarCliente;
+
+    JTable tablaClientes;
+
+    //PANEL NUEVA VENTA
+    JPanel JPanelNuevaVenta;
+
+    JLabel lblCliente;
+    JComboBox cmbClientes;
+
+    JLabel lblFechaVenta;
+    DatePicker dpFechaVenta;
+
+    JLabel lblMetodoPago;
+    JComboBox cmbMetodoPago;
+
+    JLabel lblProducto;
+    JComboBox cmbProductos;
+
+    JLabel lblCantidad;
+    JSpinner spnCantidad;
+
+    JButton btnAnadirVenta;
+
+    JTable tablaNuevaVenta;
+
+    JButton btnEliminarVenta;
+
+    JPanel panelResumenVenta;
+        JLabel lblResumen;
+        JLabel lblBaseImponible;
+            JLabel lblResultadoBaseImponible;
+        JLabel lblIVA;
+            JLabel lblResultadoIVA;
+        JLabel lblTotal;
+        JLabel lblResultadoTotal;
+        JButton btnConfirmarVenta;
+
+    //PANEL PEDIDOS
+    JPanel JPanelPedidos;
+
+    JComboBox cmbFiltroPedidos;
+
+    JTextField txtBuscarClienteFecha;
+    JButton btnBuscarPedido;
+
+    JTable tablaBuscarPedido;
+
+    JLabel lblResumenPedido;
+    JTable tablaResumenPedido;
+
+
+    JButton btnMarcarEnviado;
+    JButton btnCancelarPedido;
 
 
 }
