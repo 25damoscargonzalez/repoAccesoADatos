@@ -22,7 +22,7 @@
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../LibreriaBBDDCompleta" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -87,6 +87,7 @@
       <workItem from="1797492064194" duration="6839000" />
       <workItem from="1797532271212" duration="6512000" />
       <workItem from="1797577680742" duration="3562000" />
+      <workItem from="1797839753093" duration="5140000" />
     </task>
     <servers />
   </component>

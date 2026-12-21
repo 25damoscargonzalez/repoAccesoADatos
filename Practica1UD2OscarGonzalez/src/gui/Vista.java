@@ -32,16 +32,14 @@ public class Vista {
     JLabel lblStock;
     JSpinner spnStock;
 
-    JLabel lblTipoSensor;
-    JTextField txtTipoSensor;
+    JLabel lblPrimera;
+    JTextField txtPrimera;
 
-    JLabel lblResolucionMpx;
-    JTextField txtResolucionMpx;
+    JLabel lblTecera;
+    JTextField txtTercera;
 
-    JLabel lblVideoMax;
-    JTextField txtVideoMax;
-
-    JCheckBox chkEsSinEspejo;
+    JLabel lblCuarta;
+    JTextField txtCuarta;
 
     JButton btnCrearNuevoProducto;
     JButton btnLimpiarProducto;
@@ -143,6 +141,8 @@ public class Vista {
 
     JButton btnMarcarEnviado;
     JButton btnCancelarPedido;
+    private JLabel lblSegunda;
+    private JTextField txtSegunda;
 
 
 }

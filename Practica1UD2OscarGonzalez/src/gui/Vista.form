@@ -77,29 +77,21 @@
                 </constraints>
                 <properties/>
               </component>
-              <component id="c41ad" class="javax.swing.JLabel" binding="lblTipoSensor">
+              <component id="c41ad" class="javax.swing.JLabel" binding="lblPrimera">
                 <constraints>
                   <grid row="7" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
                 </constraints>
                 <properties>
-                  <text value="Tipo de sensor"/>
+                  <text value="Primera"/>
                 </properties>
               </component>
-              <component id="60d80" class="javax.swing.JTextField" binding="txtTipoSensor">
+              <component id="60d80" class="javax.swing.JTextField" binding="txtPrimera">
                 <constraints>
                   <grid row="8" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
                     <preferred-size width="150" height="-1"/>
                   </grid>
                 </constraints>
                 <properties/>
-              </component>
-              <component id="76573" class="javax.swing.JCheckBox" binding="chkEsSinEspejo">
-                <constraints>
-                  <grid row="11" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
-                </constraints>
-                <properties>
-                  <text value="Es sin espejo"/>
-                </properties>
               </component>
               <component id="a63dc" class="javax.swing.JButton" binding="btnCrearNuevoProducto">
                 <constraints>
@@ -123,15 +115,15 @@
                 </constraints>
                 <properties/>
               </component>
-              <component id="aeabf" class="javax.swing.JLabel" binding="lblResolucionMpx">
+              <component id="aeabf" class="javax.swing.JLabel" binding="lblTecera">
                 <constraints>
                   <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
                 </constraints>
                 <properties>
-                  <text value="Resolución Mpx"/>
+                  <text value="Tercera"/>
                 </properties>
               </component>
-              <component id="a8881" class="javax.swing.JTextField" binding="txtResolucionMpx">
+              <component id="a8881" class="javax.swing.JTextField" binding="txtTercera">
                 <constraints>
                   <grid row="10" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
                     <preferred-size width="150" height="-1"/>
@@ -139,7 +131,7 @@
                 </constraints>
                 <properties/>
               </component>
-              <component id="e9ea1" class="javax.swing.JTextField" binding="txtVideoMax">
+              <component id="e9ea1" class="javax.swing.JTextField" binding="txtCuarta">
                 <constraints>
                   <grid row="10" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
                     <preferred-size width="150" height="-1"/>
@@ -147,12 +139,12 @@
                 </constraints>
                 <properties/>
               </component>
-              <component id="77fda" class="javax.swing.JLabel" binding="lblVideoMax">
+              <component id="77fda" class="javax.swing.JLabel" binding="lblCuarta">
                 <constraints>
                   <grid row="9" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
                 </constraints>
                 <properties>
-                  <text value="Video máx."/>
+                  <text value="Cuarta"/>
                 </properties>
               </component>
               <component id="d3f73" class="javax.swing.JButton" binding="btnModificarProducto">
@@ -271,6 +263,22 @@
                 <properties>
                   <text value="Limpiar"/>
                 </properties>
+              </component>
+              <component id="c0f2a" class="javax.swing.JLabel" binding="lblSegunda">
+                <constraints>
+                  <grid row="7" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <text value="Segunda"/>
+                </properties>
+              </component>
+              <component id="9277" class="javax.swing.JTextField" binding="txtSegunda">
+                <constraints>
+                  <grid row="8" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="150" height="-1"/>
+                  </grid>
+                </constraints>
+                <properties/>
               </component>
             </children>
           </grid>

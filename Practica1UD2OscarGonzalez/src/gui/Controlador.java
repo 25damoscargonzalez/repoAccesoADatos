@@ -15,8 +15,8 @@ public class Controlador implements ActionListener, ListSelectionListener, Windo
     public Controlador(Modelo modelo, Vista vista) {
         this.modelo = modelo;
         this.vista = vista;
-        //modelo.conectar();                                      //Si me da error de conexion, me lo dara al iniciar la app
-        //setOptions();
+        modelo.conectar();                                      //Si me da error de conexion, me lo dara al iniciar la app
+        setOptions();
         addActionListeners(this);
         addWindowsSelectionListener(this);
         //refrescarTodo();
