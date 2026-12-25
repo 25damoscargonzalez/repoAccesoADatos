@@ -11,10 +11,10 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Kotlin File" />
         <option value="Kotlin Enum" />
         <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -88,6 +88,7 @@
       <workItem from="1797532271212" duration="6512000" />
       <workItem from="1797577680742" duration="3562000" />
       <workItem from="1797839753093" duration="5140000" />
+      <workItem from="1798196981639" duration="1319000" />
     </task>
     <servers />
   </component>
